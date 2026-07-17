@@ -41,16 +41,31 @@ export function Credentials() {
                 
                 <h3 className="text-2xl font-serif text-foreground mb-4">Tribunal de Justiça do Paraná</h3>
                 <p className="text-foreground/70 font-light mb-6">
-                  Foram 15 anos de atuação ininterrupta como Assessor Jurídico no TJPR. 
+                  Foram 15 anos de atuação ininterrupta como Assessor Jurídico de Desembargador no TJPR. 
                   Uma trajetória marcada pela análise profunda de recursos, elaboração de votos 
                   em matérias de alta indagação e convívio diário com a cúpula do judiciário paranaense.
                 </p>
                 
-                <p className="text-foreground/70 font-light">
+                <p className="text-foreground/70 font-light mb-6">
                   Essa bagagem institucional confere ao escritório um lastro de credibilidade e uma 
                   compreensão tática que raramente se encontra na advocacia privada. Sabemos exatamente 
                   o que é relevante para o magistrado.
                 </p>
+
+                <div className="pt-6 border-t border-primary/20 space-y-3">
+                  <div className="flex items-start gap-3">
+                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
+                    <p className="text-foreground/60 text-sm font-light">Graduado em Direito — UniiBrasil, Curitiba/PR</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
+                    <p className="text-foreground/60 text-sm font-light">Pós-graduado em Processo Civil — ABDConst (Academia Brasileira de Direito Constitucional)</p>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
+                    <p className="text-foreground/60 text-sm font-light">OAB/PR 132.838</p>
+                  </div>
+                </div>
               </div>
             </FadeIn>
           </div>

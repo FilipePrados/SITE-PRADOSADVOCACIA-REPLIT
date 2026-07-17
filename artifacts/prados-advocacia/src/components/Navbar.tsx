@@ -41,7 +41,8 @@ export function Navbar() {
           <img 
             src={logoImg} 
             alt="Prados Advocacia Logo" 
-            className="h-12 w-auto object-contain transition-transform duration-500 group-hover:scale-105" 
+            className="h-12 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+            style={{ filter: 'brightness(1.1) contrast(1.3) saturate(1.1)' }}
           />
         </a>
 

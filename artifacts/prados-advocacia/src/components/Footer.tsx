@@ -11,7 +11,8 @@ export function Footer() {
             <img 
               src={logoImg} 
               alt="Prados Advocacia" 
-              className="h-20 w-auto opacity-80"
+              className="h-20 w-auto opacity-90"
+              style={{ filter: 'brightness(1.1) contrast(1.2) saturate(1.1)' }}
             />
           </div>
           
@@ -25,19 +26,33 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-white/5 text-sm text-foreground/40 font-light">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pt-10 border-t border-white/5 text-sm text-foreground/40 font-light">
           <div className="text-center md:text-left">
             <p>&copy; {year} Prados Advocacia.</p>
             <p>Todos os direitos reservados.</p>
           </div>
           
-          <div className="text-center">
-            <p>Curitiba, PR — Brasil</p>
+          <div className="text-center md:text-left">
+            <p className="text-foreground/60 mb-1">Dr. Filipe Leon Prados</p>
+            <p>OAB/PR 132.838</p>
           </div>
 
-          <div className="text-center md:text-right">
-            <a href="#contact" className="hover:text-primary transition-colors">
-              Política de Privacidade
+          <div className="text-center">
+            <p>Rua Matos Costa, Centro</p>
+            <p>Porto União — PR, Brasil</p>
+          </div>
+
+          <div className="text-center md:text-right space-y-1">
+            <a 
+              href="https://instagram.com/prados.advocacia" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="block hover:text-primary transition-colors"
+            >
+              @prados.advocacia
+            </a>
+            <a href="mailto:filipe.prados@pradosadvocacia.com.br" className="block hover:text-primary transition-colors">
+              filipe.prados@pradosadvocacia.com.br
             </a>
           </div>
         </div>

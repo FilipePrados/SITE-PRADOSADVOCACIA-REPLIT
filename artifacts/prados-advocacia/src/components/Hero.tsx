@@ -12,7 +12,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img 
           src={heroPhoto} 
-          alt="Dr. Prados" 
+          alt="Dr. Filipe Leon Prados" 
           className="w-full h-full object-cover object-top opacity-50 filter brightness-[0.7] contrast-[1.1]"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/20" />
@@ -27,6 +27,7 @@ export function Hero() {
                 src={logoImg} 
                 alt="Prados Advocacia" 
                 className="h-24 md:h-32 w-auto object-contain drop-shadow-2xl opacity-90"
+                style={{ filter: 'brightness(1.1) contrast(1.3) saturate(1.1)' }}
               />
             </div>
           </FadeIn>

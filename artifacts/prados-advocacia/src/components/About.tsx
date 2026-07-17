@@ -12,7 +12,7 @@ export function About() {
               <div className="relative z-10 gold-border-gradient p-2">
                 <img 
                   src={photoAbout} 
-                  alt="Dr. Prados analisando documentos" 
+                  alt="Dr. Filipe Leon Prados analisando documentos" 
                   className="w-full h-auto object-cover grayscale-[0.2] contrast-[1.1]"
                 />
               </div>
@@ -35,7 +35,7 @@ export function About() {
             <FadeIn delay={0.2}>
               <div className="space-y-6 text-foreground/80 font-light leading-relaxed text-lg">
                 <p>
-                  Comandado pelo Dr. Prados, o escritório nasce da profunda experiência 
+                  Comandado pelo Dr. Filipe Leon Prados, o escritório nasce da profunda experiência 
                   adquirida ao longo de 15 anos atuando como assessor jurídico de Desembargador 
                   no Tribunal de Justiça do Paraná (TJPR).
                 </p>
@@ -45,9 +45,9 @@ export function About() {
                   mas exatamente como ela é interpretada e aplicada pelos tribunais.
                 </p>
                 <p>
-                  Nossa atuação é pautada pela precisão técnica, discrição absoluta e o compromisso 
-                  inabalável com o resultado. Não somos apenas advogados; somos arquitetos de 
-                  soluções jurídicas para questões de alta complexidade.
+                  Graduado em Direito pela UniiBrasil (Curitiba) e pós-graduado em Processo Civil 
+                  pela Academia Brasileira de Direito Constitucional (ABDConst), Dr. Filipe Leon Prados 
+                  alia formação sólida à experiência prática construída dentro da cúpula do judiciário paranaense.
                 </p>
               </div>
               
