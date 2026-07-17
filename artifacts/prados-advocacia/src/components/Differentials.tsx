@@ -25,8 +25,10 @@ export function Differentials() {
                   <div className="absolute w-2 h-2 rounded-full bg-primary -left-[4.5px] top-2" />
                   <h3 className="text-xl font-serif text-foreground mb-3">Visão de Julgador</h3>
                   <p className="text-foreground/70 font-light leading-relaxed">
-                    Quinze anos redigindo e analisando decisões no TJPR nos permitem estruturar 
-                    ações não apenas para argumentar, mas para facilitar a compreensão e o convencimento do magistrado.
+                    A longa experiência na análise e redação de decisões judiciais permite 
+                    estruturar teses e peças processuais com maior compreensão da lógica 
+                    decisória dos tribunais — buscando clareza, persuasão técnica e precisão 
+                    argumentativa em cada caso.
                   </p>
                 </div>
               </FadeIn>
@@ -36,19 +38,21 @@ export function Differentials() {
                   <div className="absolute w-2 h-2 rounded-full bg-primary -left-[4.5px] top-2" />
                   <h3 className="text-xl font-serif text-foreground mb-3">Artesania Jurídica</h3>
                   <p className="text-foreground/70 font-light leading-relaxed">
-                    Não trabalhamos com modelos padronizados. Cada caso recebe um tratamento 
-                    artesanal, com teses forjadas especificamente para o seu cenário e necessidades.
+                    Soluções genéricas e modelos padronizados não têm lugar aqui. Cada caso é 
+                    tratado como objeto de análise singular, com estratégia própria e construção 
+                    técnica adequada às suas particularidades e objetivos específicos.
                   </p>
                 </div>
               </FadeIn>
 
               <FadeIn delay={0.3}>
                 <div className="relative pl-8 border-l border-primary/20 hover:border-primary transition-colors duration-500">
-                  <div className="absolute w-2 h-2 rounded-full bg-accent -left-[4.5px] top-2" />
+                  <div className="absolute w-2 h-2 rounded-full bg-primary -left-[4.5px] top-2" />
                   <h3 className="text-xl font-serif text-foreground mb-3">Comprometimento de Elite</h3>
                   <p className="text-foreground/70 font-light leading-relaxed">
-                    Atendemos um número selecionado de clientes para garantir que o próprio 
-                    sócio-fundador esteja no controle absoluto de cada detalhe estratégico do processo.
+                    Atuação próxima, seletiva e personalizada. O advogado responsável acompanha 
+                    diretamente cada caso relevante, garantindo atenção estratégica real — não 
+                    delegação impessoal.
                   </p>
                 </div>
               </FadeIn>
@@ -59,7 +63,7 @@ export function Differentials() {
             <FadeIn direction="left" className="h-full">
               <img 
                 src={photoSignature} 
-                alt="Assinatura de documentos" 
+                alt="Dr. Filipe Leon Prados — Prados Advocacia" 
                 className="w-full h-full object-cover grayscale-[0.3] contrast-125"
               />
               <div className="absolute inset-0 border-[1px] border-primary/20 m-6 mix-blend-overlay" />

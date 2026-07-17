@@ -13,20 +13,20 @@ export function Hero() {
         <img 
           src={heroPhoto} 
           alt="Dr. Filipe Leon Prados" 
-          className="w-full h-full object-cover object-top opacity-50 filter brightness-[0.7] contrast-[1.1]"
+          className="w-full h-full object-cover object-top opacity-55 filter brightness-[0.65] contrast-[1.15]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-background/20" />
-        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent w-full md:w-2/3" />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/15" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background via-background/75 to-transparent w-full md:w-2/3" />
       </div>
 
       <div className="container relative z-10 px-6 md:px-12 pt-32 pb-20 mx-auto flex flex-col justify-center">
         <div className="max-w-3xl">
           <FadeIn delay={0.2} duration={1}>
-            <div className="mb-8">
+            <div className="mb-10">
                <img 
                 src={logoImg} 
                 alt="Prados Advocacia" 
-                className="h-24 md:h-32 w-auto object-contain drop-shadow-2xl opacity-90"
+                className="h-20 md:h-28 w-auto object-contain drop-shadow-2xl opacity-90"
                 style={{ filter: 'brightness(1.1) contrast(1.3) saturate(1.1)' }}
               />
             </div>
@@ -41,14 +41,14 @@ export function Hero() {
           </FadeIn>
 
           <FadeIn delay={0.6} duration={1}>
-            <p className="text-lg md:text-xl text-foreground/70 mb-10 max-w-xl leading-relaxed font-light">
-              Uma advocacia pautada por 15 anos de atuação nos bastidores 
-              da mais alta corte do Tribunal de Justiça do Paraná.
+            <p className="text-lg md:text-xl text-foreground/65 mb-12 max-w-xl leading-relaxed font-light">
+              Quinze anos de experiência no Tribunal de Justiça do Paraná, 
+              convertidos em advocacia estratégica, técnica e personalizada.
             </p>
           </FadeIn>
 
           <FadeIn delay={0.8} duration={1}>
-            <div className="flex flex-col sm:flex-row gap-6">
+            <div className="flex flex-col sm:flex-row gap-5">
               <a 
                 href="#contact"
                 className="px-8 py-4 bg-primary text-primary-foreground font-medium tracking-widest uppercase text-sm hover:bg-primary/90 transition-all duration-300 text-center"
@@ -57,7 +57,7 @@ export function Hero() {
               </a>
               <a 
                 href="#about"
-                className="px-8 py-4 border border-primary/30 text-primary font-medium tracking-widest uppercase text-sm hover:border-primary transition-all duration-300 text-center"
+                className="px-8 py-4 border border-primary/30 text-primary font-medium tracking-widest uppercase text-sm hover:border-primary hover:bg-primary/5 transition-all duration-300 text-center"
               >
                 Conheça a Trajetória
               </a>
@@ -68,7 +68,7 @@ export function Hero() {
       
       {/* Scroll indicator */}
       <FadeIn delay={1.5} duration={1} className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 hidden md:block">
-        <div className="flex flex-col items-center gap-2 opacity-50">
+        <div className="flex flex-col items-center gap-2 opacity-40">
           <span className="text-xs uppercase tracking-[0.3em]">Scroll</span>
           <div className="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent" />
         </div>

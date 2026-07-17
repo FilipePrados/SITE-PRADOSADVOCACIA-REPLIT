@@ -86,7 +86,7 @@ export function Contact() {
               <div className="gold-border-gradient p-1 h-full">
                 <img 
                   src={photoContact} 
-                  alt="Dr. Prados" 
+                  alt="Dr. Filipe Leon Prados" 
                   className="w-full h-full object-cover filter contrast-125 brightness-90"
                 />
               </div>

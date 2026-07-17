@@ -1,0 +1,259 @@
+Refine o site institucional da Prados Advocacia mantendo a estrutura geral atual e a identidade visual premium em preto e dourado, mas elevando significativamente o nível de sofisticação, coerência visual, autoridade institucional e qualidade dos textos.
+
+OBJETIVO GERAL:
+O site deve transmitir advocacia estratégica, autoridade, sofisticação, confiança, inteligência jurídica, proximidade profissional e alto padrão. O resultado final deve parecer o site de um escritório jurídico sério, autoral, refinado e altamente confiável.
+
+PRESERVE:
+- Fundo preto ou preto profundo.
+- Detalhes dourados.
+- Tipografia elegante.
+- Atmosfera premium.
+- Estrutura institucional atual.
+- Cards das áreas de atuação.
+- Seção “Método Prados”.
+- Seção institucional sobre experiência no TJPR.
+- Seção final de contato.
+- Layout escuro, sóbrio e sofisticado.
+
+EVITE:
+- Qualquer tom azul.
+- Aparência genérica de template.
+- Excesso de animações.
+- Efeitos chamativos demais.
+- Linguagem exagerada.
+- Promessas implícitas de resultado.
+- Qualquer texto que possa sugerir influência indevida sobre magistrados ou decisões.
+
+1. MELHORAR AS IMAGENS DO ADVOGADO
+A foto atual deve ser substituída ou visualmente refinada para parecer mais realista, sofisticada, institucional e natural.
+
+A direção visual desejada é:
+- advogado elegante e realista;
+- barba bem definida;
+- cabelo alinhado;
+- terno escuro;
+- gravata vinho ou vermelha escura;
+- expressão serena, confiante, inteligente e sóbria;
+- postura profissional;
+- iluminação cinematográfica quente;
+- ambiente jurídico sofisticado;
+- madeira escura;
+- livros;
+- elementos discretos ligados ao Direito;
+- aparência premium;
+- evitar aparência artificial, genérica ou excessivamente “IA”.
+
+As imagens devem parecer consistentes entre si e integrar-se naturalmente à identidade visual do site.
+
+2. HERO / PRIMEIRA DOBRA
+Preserve a força visual atual da abertura do site.
+
+Mantenha como eixo central:
+“Estratégia Jurídica.
+Resultados Reais.
+Confiança que Gera Valor.”
+
+Refine apenas espaçamentos, hierarquia visual, contraste e legibilidade, se necessário.
+
+Mantenha CTAs claros, como:
+- Agendar Consulta
+- Conheça a Trajetória
+
+O hero deve causar forte impressão inicial de autoridade, estratégia e sofisticação.
+
+3. SEÇÃO “O ESCRITÓRIO”
+Refine o texto e a apresentação visual.
+
+Evite a frase:
+“Mais de uma década decidindo o direito.”
+
+Substitua por uma formulação mais precisa e elegante, preferencialmente:
+“Mais de uma década no centro das decisões.”
+
+ou:
+“Mais de uma década compreendendo como o direito é decidido.”
+
+ou:
+“Experiência construída no centro das decisões jurídicas.”
+
+Destaque de forma institucional:
+- 15 anos de experiência profissional no Tribunal de Justiça do Paraná;
+- atuação como assessor jurídico em gabinete de Desembargador;
+- experiência na análise, redação e revisão de decisões judiciais;
+- graduação em Direito pela UniBrasil;
+- pós-graduação em Processo Civil pela ABDConst;
+- visão estratégica construída a partir de longa vivência institucional.
+
+O texto deve demonstrar autoridade e experiência sem exagerar a função anteriormente exercida.
+
+4. SEÇÃO “ÁREAS DE ATUAÇÃO”
+Preserve os cards atuais e melhore a apresentação.
+
+Use ícones vetoriais dourados, de traço fino, elegante e uniforme.
+
+Áreas:
+- Direito Empresarial
+- Direito Tributário
+- BPC/LOAS
+- Direitos da Pessoa com Deficiência
+- Direito à Saúde
+- Atuações Incidentais
+
+Refine as descrições para ficarem:
+- claras;
+- objetivas;
+- sofisticadas;
+- juridicamente precisas.
+
+Dê maior destaque visual às áreas Empresarial, Tributária e BPC/LOAS, sem excluir as demais.
+
+5. SEÇÃO “O MÉTODO PRADOS”
+Preserve esta seção como um dos principais diferenciais do site.
+
+Mantenha o título:
+“O Método Prados”
+
+Mantenha a ideia:
+“A diferença entre demandar e resolver.”
+
+Preserve os três pilares:
+- Visão de Julgador
+- Artesania Jurídica
+- Comprometimento de Elite
+
+Refine os textos para que transmitam:
+
+Visão de Julgador:
+Longa experiência analisando e redigindo decisões judiciais permite estruturar teses e peças com maior compreensão da lógica decisória dos tribunais, buscando clareza, persuasão e precisão técnica.
+
+Artesania Jurídica:
+Evitar soluções genéricas e modelos padronizados. Cada caso deve ser apresentado como objeto de análise individual, estratégia própria e construção técnica adequada às suas particularidades.
+
+Comprometimento de Elite:
+Atuação próxima, seletiva e personalizada, com atenção direta do advogado responsável e acompanhamento estratégico dos casos relevantes.
+
+Mantenha linguagem forte, mas institucional, elegante e ética.
+
+6. SEÇÃO SOBRE EXPERIÊNCIA NO TJPR
+Preserve a seção institucional que destaca a experiência no Tribunal de Justiça do Paraná.
+
+Refine o título para algo como:
+“Autoridade construída no rigor do tribunal.”
+
+ou:
+“Experiência institucional que se transforma em estratégia.”
+
+O texto deve explicar que a experiência prolongada no TJPR proporcionou:
+- compreensão profunda da lógica decisória;
+- experiência com análise de recursos;
+- estruturação de votos;
+- análise de matérias jurídicas complexas;
+- contato intenso com jurisprudência;
+- visão prática sobre como argumentos jurídicos são avaliados.
+
+Evite qualquer formulação que sugira influência pessoal ou vantagem indevida perante magistrados.
+
+7. NÚMEROS E INDICADORES
+Preserve indicadores como:
+“15+ anos no TJPR”
+
+Revise qualquer informação sobre número de decisões, votos ou minutas para evitar exageros ou afirmações não comprováveis.
+
+Prefira formulações institucionais como:
+“Milhares de análises, decisões e minutas jurídicas ao longo da trajetória institucional”
+
+somente se isso puder ser sustentado.
+
+8. SEÇÃO DE CONTATO
+Preserve a atual estrutura visual.
+
+Manter:
+- WhatsApp / telefone
+- e-mail
+- Instagram
+- endereço
+
+CTA principal:
+“Falar com o Escritório”
+
+ou:
+“Agendar Consulta”
+
+O botão de WhatsApp deve funcionar corretamente e abrir diretamente a conversa.
+
+E-mail:
+filipe.prados@pradosadvocacia.com.br
+
+Instagram:
+@prados.advocacia
+
+Endereço:
+Rua Matos Costa, Centro
+Porto União – PR, Brasil
+
+Revise a indicação de estado/cidade se necessário para garantir consistência e correção.
+
+9. NAVEGAÇÃO
+Mantenha menu fixo e elegante com:
+- Início
+- O Escritório
+- Áreas de Atuação
+- Diferenciais
+- Trajetória
+- Contato
+- Consulta
+
+Garanta rolagem suave entre seções.
+
+10. RESPONSIVIDADE
+Revise cuidadosamente a versão mobile.
+
+Garanta:
+- títulos legíveis;
+- menu funcional;
+- imagens bem recortadas;
+- cards empilhados corretamente;
+- botões acessíveis;
+- espaçamentos consistentes;
+- carregamento rápido.
+
+11. MICRODETALHES
+Refine:
+- alinhamentos;
+- espaçamentos;
+- bordas douradas;
+- tamanhos de fonte;
+- proporções entre imagens e textos;
+- contrastes;
+- estados hover;
+- transições discretas;
+- consistência entre as seções.
+
+12. IDENTIDADE VISUAL
+Use exclusivamente:
+- preto;
+- dourado;
+- branco/off-white;
+- tons muito discretos de cinza.
+
+Não utilizar azul.
+
+13. TOM DE TEXTO
+Todo o conteúdo deve seguir o tom:
+- elegante;
+- estratégico;
+- técnico;
+- seguro;
+- institucional;
+- sofisticado;
+- sem clichês;
+- sem exageros;
+- sem promessas de resultado.
+
+14. RESULTADO FINAL ESPERADO
+O site deve parecer menos um template de advocacia e mais uma marca jurídica autoral.
+
+A sensação final deve ser:
+“Advocacia estratégica de alto nível, com experiência institucional, profundidade técnica, atuação personalizada e identidade própria.”
+
+Faça todas as melhorias preservando o que já funciona bem no site atual e alterando apenas o que efetivamente elevar a qualidade visual, institucional e comercial.

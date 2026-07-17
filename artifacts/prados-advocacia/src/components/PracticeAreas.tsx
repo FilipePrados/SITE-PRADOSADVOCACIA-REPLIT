@@ -5,32 +5,38 @@ const PRACTICES = [
   {
     icon: Building2,
     title: 'Direito Empresarial',
-    description: 'Assessoria consultiva e contenciosa focada na proteção e no crescimento sustentável de sua empresa. Estruturação societária, contratos complexos e resolução de conflitos.'
+    description: 'Assessoria jurídica consultiva e contenciosa para empresas. Estruturação societária, contratos estratégicos, prevenção e resolução de conflitos com rigor técnico e visão de negócio.',
+    featured: true,
   },
   {
     icon: Briefcase,
     title: 'Direito Tributário',
-    description: 'Planejamento e defesa tributária. Mitigação de riscos, recuperação de créditos e atuação contenciosa em instâncias administrativas e judiciais.'
+    description: 'Planejamento tributário, defesa em processos administrativos e judiciais, recuperação de créditos e mitigação de riscos fiscais. Atuação técnica e estratégica na relação entre contribuinte e Fisco.',
+    featured: true,
   },
   {
     icon: UserCheck,
     title: 'BPC/LOAS',
-    description: 'Atuação especializada na obtenção do Benefício de Prestação Continuada. Superamos as barreiras administrativas e judiciais para garantir o seu direito.'
+    description: 'Atuação especializada na concessão do Benefício de Prestação Continuada. Análise criteriosa dos requisitos legais, condução administrativa e contenciosa para a efetivação do direito.',
+    featured: true,
   },
   {
     icon: Scale,
     title: 'Direitos da Pessoa com Deficiência',
-    description: 'Defesa intransigente das garantias constitucionais e legais, assegurando acessibilidade, inclusão e o respeito irrestrito aos direitos da pessoa com deficiência.'
+    description: 'Tutela das garantias constitucionais e legais asseguradas à pessoa com deficiência. Atuação em acessibilidade, inclusão, benefícios e defesa de direitos fundamentais nas esferas administrativa e judicial.',
+    featured: false,
   },
   {
     icon: HeartPulse,
     title: 'Direito à Saúde',
-    description: 'Medidas de urgência contra planos de saúde e o Estado para fornecimento de medicamentos de alto custo, tratamentos e cirurgias essenciais.'
+    description: 'Medidas judiciais urgentes contra planos de saúde e entes públicos para fornecimento de medicamentos de alto custo, realização de tratamentos e cirurgias essenciais. Celeridade e precisão técnica.',
+    featured: false,
   },
   {
     icon: Search,
     title: 'Atuações Incidentais',
-    description: 'Consultoria jurídica de alta complexidade e emissão de pareceres. Intervenções estratégicas em processos já em curso para reverter cenários desfavoráveis.'
+    description: 'Pareceres jurídicos, consultoria especializada e intervenções estratégicas em processos em curso. Análise técnica independente para reversão de cenários desfavoráveis ou reforço de teses já apresentadas.',
+    featured: false,
   }
 ];
 
@@ -48,21 +54,34 @@ export function PracticeAreas() {
               Expertise <span className="gold-gradient-text italic">Focada</span>
             </h2>
             <p className="text-foreground/70 font-light text-lg">
-              Oferecemos soluções jurídicas personalizadas em áreas críticas, 
-              combinando rigor técnico com a vivência dos corredores dos tribunais.
+              Soluções jurídicas construídas com rigor técnico, estratégia e profundo 
+              conhecimento da dinâmica dos tribunais.
             </p>
           </FadeIn>
         </div>
 
-        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {PRACTICES.map((practice, index) => (
             <StaggerItem key={index}>
-              <div className="group h-full p-8 bg-card border border-primary/10 hover:border-primary/40 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden">
+              <div className={`group h-full p-8 border transition-all duration-500 hover:-translate-y-2 relative overflow-hidden
+                ${practice.featured 
+                  ? 'bg-card border-primary/25 hover:border-primary/60' 
+                  : 'bg-card border-primary/10 hover:border-primary/35'
+                }`}>
                 <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 
-                <practice.icon className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform duration-500" strokeWidth={1.5} />
+                {practice.featured && (
+                  <div className="absolute top-0 right-0 w-12 h-[2px] bg-primary" />
+                )}
+
+                <practice.icon 
+                  className={`w-9 h-9 mb-6 group-hover:scale-110 transition-transform duration-500
+                    ${practice.featured ? 'text-primary' : 'text-primary/70'}`} 
+                  strokeWidth={1.2} 
+                />
                 
-                <h3 className="text-xl font-serif text-foreground mb-4">
+                <h3 className={`text-xl font-serif mb-4 transition-colors duration-300
+                  ${practice.featured ? 'text-foreground group-hover:text-primary' : 'text-foreground/90 group-hover:text-primary/80'}`}>
                   {practice.title}
                 </h3>
                 

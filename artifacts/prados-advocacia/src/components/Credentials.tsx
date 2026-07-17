@@ -4,7 +4,6 @@ import photoLibrary from '@assets/1_(3)_1784324287678.png';
 export function Credentials() {
   return (
     <section id="credentials" className="py-24 md:py-32 relative bg-[#050505]">
-      {/* Background divider */}
       <div className="absolute top-0 left-0 w-full gold-divider" />
       
       <div className="container mx-auto px-6 md:px-12">
@@ -16,7 +15,7 @@ export function Credentials() {
                 <div className="absolute inset-0 bg-primary mix-blend-multiply opacity-20 z-10" />
                 <img 
                   src={photoLibrary} 
-                  alt="Dr. Prados na biblioteca" 
+                  alt="Dr. Filipe Leon Prados — biblioteca jurídica" 
                   className="w-full h-auto object-cover filter brightness-[0.8] contrast-125 relative z-0"
                 />
               </div>
@@ -30,8 +29,8 @@ export function Credentials() {
                 A Base Institucional
               </span>
               <h2 className="text-3xl md:text-5xl font-serif text-foreground mb-8 leading-tight">
-                Autoridade construída no <br/>
-                <span className="gold-gradient-text italic">rigor do tribunal.</span>
+                Experiência institucional <br/>
+                <span className="gold-gradient-text italic">que se transforma em estratégia.</span>
               </h2>
             </FadeIn>
 
@@ -40,30 +39,32 @@ export function Credentials() {
                 <div className="absolute top-0 left-0 w-2 h-full bg-primary" />
                 
                 <h3 className="text-2xl font-serif text-foreground mb-4">Tribunal de Justiça do Paraná</h3>
-                <p className="text-foreground/70 font-light mb-6">
-                  Foram 15 anos de atuação ininterrupta como Assessor Jurídico de Desembargador no TJPR. 
-                  Uma trajetória marcada pela análise profunda de recursos, elaboração de votos 
-                  em matérias de alta indagação e convívio diário com a cúpula do judiciário paranaense.
+                <p className="text-foreground/70 font-light mb-5 leading-relaxed">
+                  Quinze anos de atuação ininterrupta em gabinete de Desembargador proporcionaram 
+                  uma compreensão profunda da lógica decisória dos tribunais: como recursos são 
+                  analisados, como votos são estruturados e como matérias jurídicas complexas 
+                  são avaliadas no plano institucional.
                 </p>
                 
-                <p className="text-foreground/70 font-light mb-6">
-                  Essa bagagem institucional confere ao escritório um lastro de credibilidade e uma 
-                  compreensão tática que raramente se encontra na advocacia privada. Sabemos exatamente 
-                  o que é relevante para o magistrado.
+                <p className="text-foreground/70 font-light mb-6 leading-relaxed">
+                  Esse contato intenso com jurisprudência, doutrina aplicada e argumentação 
+                  jurídica em alto nível formou uma visão prática sobre o que efetivamente 
+                  contribui para a solidez de uma tese e para a clareza de uma pretensão 
+                  perante o Judiciário.
                 </p>
 
                 <div className="pt-6 border-t border-primary/20 space-y-3">
                   <div className="flex items-start gap-3">
-                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <p className="text-foreground/60 text-sm font-light">Graduado em Direito — UniiBrasil, Curitiba/PR</p>
+                    <div className="w-1.5 h-1.5 rounded-full bg-primary mt-[6px] flex-shrink-0" />
+                    <p className="text-foreground/65 text-sm font-light">Graduado em Direito — UniBrasil, Curitiba/PR</p>
                   </div>
                   <div className="flex items-start gap-3">
-                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <p className="text-foreground/60 text-sm font-light">Pós-graduado em Processo Civil — ABDConst (Academia Brasileira de Direito Constitucional)</p>
+                    <div className="w-1.5 h-1.5 rounded-full bg-primary mt-[6px] flex-shrink-0" />
+                    <p className="text-foreground/65 text-sm font-light">Pós-graduado em Processo Civil — ABDConst (Academia Brasileira de Direito Constitucional)</p>
                   </div>
                   <div className="flex items-start gap-3">
-                    <div className="w-1 h-1 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    <p className="text-foreground/60 text-sm font-light">OAB/PR 132.838</p>
+                    <div className="w-1.5 h-1.5 rounded-full bg-primary mt-[6px] flex-shrink-0" />
+                    <p className="text-foreground/65 text-sm font-light">OAB/PR 132.838</p>
                   </div>
                 </div>
               </div>

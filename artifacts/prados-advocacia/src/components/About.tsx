@@ -28,26 +28,28 @@ export function About() {
               </span>
               <h2 className="text-3xl md:text-5xl font-serif mb-8 text-foreground leading-tight">
                 Mais de uma década <br/>
-                <span className="gold-gradient-text italic">decidindo o direito.</span>
+                <span className="gold-gradient-text italic">no centro das decisões.</span>
               </h2>
             </FadeIn>
 
             <FadeIn delay={0.2}>
               <div className="space-y-6 text-foreground/80 font-light leading-relaxed text-lg">
                 <p>
-                  Comandado pelo Dr. Filipe Leon Prados, o escritório nasce da profunda experiência 
-                  adquirida ao longo de 15 anos atuando como assessor jurídico de Desembargador 
-                  no Tribunal de Justiça do Paraná (TJPR).
+                  Comandado pelo Dr. Filipe Leon Prados, o escritório é fruto de 15 anos de 
+                  atuação como assessor jurídico em gabinete de Desembargador no Tribunal de 
+                  Justiça do Paraná — uma trajetória construída na análise, redação e revisão 
+                  de decisões judiciais de alta complexidade.
                 </p>
                 <p>
-                  Essa vivência no epicentro das decisões judiciais mais complexas do estado 
-                  forjou uma visão estratégica singular: entendemos não apenas como a lei é escrita, 
-                  mas exatamente como ela é interpretada e aplicada pelos tribunais.
+                  Essa vivência prolongada dentro da estrutura do judiciário paranaense formou 
+                  uma visão estratégica singular: a compreensão aprofundada de como argumentos 
+                  jurídicos são construídos, avaliados e decididos nos tribunais.
                 </p>
                 <p>
-                  Graduado em Direito pela UniiBrasil (Curitiba) e pós-graduado em Processo Civil 
+                  Graduado em Direito pela UniBrasil (Curitiba) e pós-graduado em Processo Civil 
                   pela Academia Brasileira de Direito Constitucional (ABDConst), Dr. Filipe Leon Prados 
-                  alia formação sólida à experiência prática construída dentro da cúpula do judiciário paranaense.
+                  alia formação sólida à experiência prática institucional construída ao longo de 
+                  mais de uma década no centro do judiciário paranaense.
                 </p>
               </div>
               
@@ -60,7 +62,7 @@ export function About() {
                   <div className="hidden sm:block w-[1px] bg-primary/20" />
                   <div>
                     <span className="block text-4xl font-serif gold-gradient-text mb-2">Milhares</span>
-                    <span className="text-sm tracking-widest uppercase text-foreground/60">de decisões minutas</span>
+                    <span className="text-sm tracking-widest uppercase text-foreground/60">de análises e minutas</span>
                   </div>
                 </div>
               </div>
