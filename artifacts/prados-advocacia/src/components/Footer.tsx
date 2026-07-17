@@ -39,7 +39,7 @@ export function Footer() {
 
           <div className="text-center">
             <p>Rua Matos Costa, Centro</p>
-            <p>Porto União — PR, Brasil</p>
+            <p>Porto União — SC, Brasil</p>
           </div>
 
           <div className="text-center md:text-right space-y-1">

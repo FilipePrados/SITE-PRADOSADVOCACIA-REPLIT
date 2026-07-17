@@ -21,7 +21,7 @@ export function Contact() {
               </h2>
               <p className="text-foreground/70 font-light text-lg mb-12">
                 Agende uma reunião confidencial para discutirmos seu caso. 
-                Oferecemos atendimento presencial em Porto União ou por videoconferência.
+                Oferecemos atendimento presencial em Porto União — SC ou por videoconferência.
               </p>
             </FadeIn>
 
@@ -63,7 +63,7 @@ export function Contact() {
                 <div>
                   <h4 className="text-sm tracking-widest uppercase text-foreground/50 mb-1">Endereço</h4>
                   <p className="text-lg font-serif text-foreground">Rua Matos Costa, Centro</p>
-                  <p className="text-base font-light text-foreground/80">Porto União — PR, Brasil</p>
+                  <p className="text-base font-light text-foreground/80">Porto União — SC, Brasil</p>
                   <p className="text-sm text-foreground/50 mt-1 font-light">Atendimento com hora marcada</p>
                 </div>
               </div>

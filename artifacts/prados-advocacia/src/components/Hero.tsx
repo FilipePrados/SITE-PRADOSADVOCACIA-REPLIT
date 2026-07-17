@@ -21,17 +21,6 @@ export function Hero() {
 
       <div className="container relative z-10 px-6 md:px-12 pt-32 pb-20 mx-auto flex flex-col justify-center">
         <div className="max-w-3xl">
-          <FadeIn delay={0.2} duration={1}>
-            <div className="mb-10">
-               <img 
-                src={logoImg} 
-                alt="Prados Advocacia" 
-                className="h-20 md:h-28 w-auto object-contain drop-shadow-2xl opacity-90"
-                style={{ filter: 'brightness(1.1) contrast(1.3) saturate(1.1)' }}
-              />
-            </div>
-          </FadeIn>
-
           <FadeIn delay={0.4} duration={1}>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif leading-[1.1] text-foreground mb-6">
               Estratégia Jurídica. <br/>
